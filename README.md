@@ -21,6 +21,17 @@ Laravel is a web application framework with expressive, elegant syntax. We belie
 
 Laravel is accessible, powerful, and provides tools required for large, robust applications.
 
+## Movie search
+
+Movie search uses the [OMDb API](https://www.omdbapi.com/). Get an API key from [OMDb](https://www.omdbapi.com/apikey.aspx), add it to your local `.env` file, then restart the app:
+
+```env
+OMDB_API_KEY=your_api_key
+```
+
+The key stays local and should not be committed. Search movies at `/dashboard`; results are paginated.
+If PHP reports an SSL certificate error, set `OMDB_CA_BUNDLE` to the path of a trusted CA bundle (`cacert.pem`) on your machine.
+
 ## Learning Laravel
 
 Laravel has the most extensive and thorough [documentation](https://laravel.com/docs) and video tutorial library of all modern web application frameworks, making it a breeze to get started with the framework. You can also check out [Laravel Learn](https://laravel.com/learn), where you will be guided through building a modern Laravel application.

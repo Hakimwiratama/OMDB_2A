@@ -35,4 +35,9 @@ return [
         ],
     ],
 
+    'omdb' => [
+        'api_key' => env('OMDB_API_KEY'),
+        'ca_bundle' => env('OMDB_CA_BUNDLE'),
+    ],
+
 ];
